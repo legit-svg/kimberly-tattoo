@@ -398,7 +398,7 @@ body {
             rgba(0, 0, 0, 0.55),
             rgba(0, 0, 0, 0.75)
         ),
-        url('TatsBg.png');
+        url('/TatsBg.png') center/cover no-repeat;;
 
     background-size: 100% auto;
     background-position: center top;
